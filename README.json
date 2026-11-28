@@ -6,7 +6,7 @@
         {
           "node_type": "item",
           "title": "CESNET-DataZoo",
-          "description": "QUIC,TLS – 🟢 Regularly",
+          "description": "QUIC,TLS,TimeSeries,Concept Drift,ISP – 🟢 Regularly",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -33,8 +33,29 @@
         },
         {
           "node_type": "item",
+          "title": "TrafficInstruct",
+          "description": "Multi-Task Traffic Instruction Tuning for LLMs 2026 🔵 New",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A multi-task network traffic dataset and benchmark for instruction tuning. Raw PCAP and SFT data available by email application.",
+            "homepage": null,
+            "id": 1442159689,
+            "language": null,
+            "license": null,
+            "last_commit": "2026-11-10T06:13:09Z",
+            "open_issues": 0,
+            "owner": "zhengdao-li",
+            "repo": "TrafficInstruct",
+            "stars": 7,
+            "topics": []
+          },
+          "first_seen": "2026-11-28T15:42:06.066Z"
+        },
+        {
+          "node_type": "item",
           "title": "ZLab-Traffic",
-          "description": "Plaintext-Ciphertext Mapping Encrypted Traffic Dataset Covering Website Fingerprinting and Webpage Fingerprinting 2026 🔵 New",
+          "description": "Plaintext-Ciphertext Mapping WFP Dataset 2026 🔵 New",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -55,7 +76,7 @@
         {
           "node_type": "item",
           "title": "VisQUIC",
-          "description": "QUIC Traffic Captured from Different Webpages 2025 🟡 No updates",
+          "description": "QUIC Traffic from Different Webpages 2025 🟡 No updates",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -100,158 +121,186 @@
         },
         {
           "node_type": "item",
-          "title": "MobileTraffic",
-          "description": "300+ Mobile Apps 2024 🟡 No updates",
+          "title": "TrafficLLM Dataset",
+          "description": "Traffic Instruction Data for LLM Adaptation 2025 🟡 No updates",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "An anonymized mobile traffic dataset published by Chen's team (National University of Defense Technology)",
+            "description": "The repository of TrafficLLM, a universal LLM adaptation framework to learn robust traffic representation for all open-sourced LLM in real-world scenarios and enhance the generalization across diverse traffic analysis tasks.",
             "homepage": null,
-            "id": 444059649,
-            "language": null,
-            "license": null,
-            "last_commit": "2024-01-15T03:43:06Z",
-            "open_issues": 2,
-            "owner": "Abby-ZS",
-            "repo": "NUDT_MobileTraffic",
-            "stars": 61,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Network Multiflow Fingerprinting Datasets",
-          "description": "UAV, IoT Device ID, ISD, KWS, SWF 2023 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "It is a network traffic classifier based on deep learning.",
-            "homepage": null,
-            "id": 603309089,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2024-03-16T10:11:25Z",
-            "open_issues": 7,
-            "owner": "shashadehuajiang",
-            "repo": "trace_classifier",
-            "stars": 55,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "AnonProxy2023",
-          "description": "Anonymous, Proxy, VPN 2023 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 788479270,
-            "language": null,
-            "license": null,
-            "last_commit": "2024-04-18T14:05:01Z",
-            "open_issues": 0,
-            "owner": "MrRobotsAA",
-            "repo": "AnonProxy2023-Dataset",
-            "stars": 4,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "CSTNET-TLS 1.3",
-          "description": "TLS 1.3 Services 2022 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The repository of ET-BERT, a network traffic classification model on encrypted traffic. The work has been accepted as The Web Conference (WWW) 2022 accepted paper.",
-            "homepage": null,
-            "id": 457199894,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-07-23T09:04:52Z",
-            "open_issues": 0,
-            "owner": "linwhitehat",
-            "repo": "ET-BERT",
-            "stars": 687,
-            "topics": [
-              "burst-analysis",
-              "encrypted-traffic-analysis",
-              "mask-burst-modeling",
-              "pre-training",
-              "pytorch",
-              "same-origin-burst-prediction",
-              "transformer-architecture"
-            ]
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "LFETT2021 Dataset",
-          "description": "Tunnel, Proxy, VPN 2021 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The download link of LFETT2021.",
-            "homepage": null,
-            "id": 633458552,
-            "language": null,
-            "license": null,
-            "last_commit": "2023-05-08T03:13:57Z",
-            "open_issues": 0,
-            "owner": "HoneyPotter-Gzy",
-            "repo": "LFETT2021-dataset",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Wangknn-dataset",
-          "description": "Tor, Websites 2018 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Dataset from 'Effective Attacks and Provable Defenses for Website Fingerprinting'",
-            "homepage": null,
-            "id": 139822386,
-            "language": null,
-            "license": null,
-            "last_commit": "2018-07-05T09:21:59Z",
-            "open_issues": 0,
-            "owner": "kdsec",
-            "repo": "wangknn-dataset",
-            "stars": 7,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T18:50:58.398Z"
-        },
-        {
-          "node_type": "item",
-          "title": "DLWF",
-          "description": "Tor, Websites, Concept Drift, Open World 2018 🟡 No updates",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Source code for our NDSS'18 paper \"Automated Website Fingerprinting through Deep Learning\"",
-            "homepage": null,
-            "id": 121912028,
+            "id": 857222129,
             "language": "Python",
             "license": null,
-            "last_commit": "2023-10-09T14:12:45Z",
-            "open_issues": 2,
-            "owner": "DistriNet",
-            "repo": "DLWF",
-            "stars": 119,
+            "last_commit": "2025-11-05T17:27:07Z",
+            "open_issues": 34,
+            "owner": "ZGC-LLM-Safety",
+            "repo": "TrafficLLM",
+            "stars": 453,
             "topics": []
           },
-          "first_seen": "2026-08-28T18:50:58.398Z"
+          "first_seen": "2026-11-28T15:42:06.066Z"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "MobileTraffic",
+              "description": "300+ Mobile Apps 2024 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An anonymized mobile traffic dataset published by Chen's team (National University of Defense Technology)",
+                "homepage": null,
+                "id": 444059649,
+                "language": null,
+                "license": null,
+                "last_commit": "2024-01-15T03:43:06Z",
+                "open_issues": 2,
+                "owner": "Abby-ZS",
+                "repo": "NUDT_MobileTraffic",
+                "stars": 61,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Network Multiflow Fingerprinting Datasets",
+              "description": "UAV, IoT Device ID, ISD, KWS, SWF 2023 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "It is a network traffic classifier based on deep learning.",
+                "homepage": null,
+                "id": 603309089,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2024-03-16T10:11:25Z",
+                "open_issues": 7,
+                "owner": "shashadehuajiang",
+                "repo": "trace_classifier",
+                "stars": 55,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "AnonProxy2023",
+              "description": "Anonymous, Proxy, VPN 2023 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 788479270,
+                "language": null,
+                "license": null,
+                "last_commit": "2024-04-18T14:05:01Z",
+                "open_issues": 0,
+                "owner": "MrRobotsAA",
+                "repo": "AnonProxy2023-Dataset",
+                "stars": 4,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "CSTNET-TLS 1.3",
+              "description": "TLS 1.3 Services 2022 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The repository of ET-BERT, a network traffic classification model on encrypted traffic. The work has been accepted as The Web Conference (WWW) 2022 accepted paper.",
+                "homepage": null,
+                "id": 457199894,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-07-23T09:04:52Z",
+                "open_issues": 0,
+                "owner": "linwhitehat",
+                "repo": "ET-BERT",
+                "stars": 687,
+                "topics": [
+                  "burst-analysis",
+                  "encrypted-traffic-analysis",
+                  "mask-burst-modeling",
+                  "pre-training",
+                  "pytorch",
+                  "same-origin-burst-prediction",
+                  "transformer-architecture"
+                ]
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "LFETT2021 Dataset",
+              "description": "Tunnel, Proxy, VPN 2021 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The download link of LFETT2021.",
+                "homepage": null,
+                "id": 633458552,
+                "language": null,
+                "license": null,
+                "last_commit": "2023-05-08T03:13:57Z",
+                "open_issues": 0,
+                "owner": "HoneyPotter-Gzy",
+                "repo": "LFETT2021-dataset",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Wangknn-dataset",
+              "description": "Tor, Websites 2018 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Dataset from 'Effective Attacks and Provable Defenses for Website Fingerprinting'",
+                "homepage": null,
+                "id": 139822386,
+                "language": null,
+                "license": null,
+                "last_commit": "2018-07-05T09:21:59Z",
+                "open_issues": 0,
+                "owner": "kdsec",
+                "repo": "wangknn-dataset",
+                "stars": 7,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            },
+            {
+              "node_type": "item",
+              "title": "DLWF",
+              "description": "Tor, Websites, Concept Drift, Open World 2018 🟡 No updates",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Source code for our NDSS'18 paper \"Automated Website Fingerprinting through Deep Learning\"",
+                "homepage": null,
+                "id": 121912028,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2023-10-09T14:12:45Z",
+                "open_issues": 2,
+                "owner": "DistriNet",
+                "repo": "DLWF",
+                "stars": 119,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T18:50:58.398Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "Earlier Datasets (2024 and before)"
         }
       ],
       "title": "Datasets"
@@ -991,7 +1040,7 @@
                     "open_issues": 0,
                     "owner": "Sec-AI-research",
                     "repo": "WebSpotter",
-                    "stars": 6,
+                    "stars": 7,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T04:45:06.265Z"
@@ -1322,7 +1371,7 @@
                         "open_issues": 1,
                         "owner": "FIND-Lab",
                         "repo": "Website-Fingerprinting-Library",
-                        "stars": 189,
+                        "stars": 190,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T18:50:58.398Z"
@@ -2423,7 +2472,7 @@
                 "open_issues": 23,
                 "owner": "ymirsky",
                 "repo": "Kitsune-py",
-                "stars": 402,
+                "stars": 403,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.398Z"
@@ -2925,11 +2974,11 @@
             "id": 24911519,
             "language": "C++",
             "license": "Unlicense",
-            "last_commit": "2026-11-27T09:21:34Z",
-            "open_issues": 64,
+            "last_commit": "2026-11-28T02:05:07Z",
+            "open_issues": 66,
             "owner": "seladb",
             "repo": "PcapPlusPlus",
-            "stars": 3177,
+            "stars": 3178,
             "topics": [
               "cpp",
               "dpdk",
@@ -3034,7 +3083,7 @@
             "open_issues": 16,
             "owner": "cisco",
             "repo": "mercury",
-            "stars": 523,
+            "stars": 524,
             "topics": [
               "fingerprinting",
               "linux",
@@ -3103,7 +3152,7 @@
             "open_issues": 1,
             "owner": "FIND-Lab",
             "repo": "Website-Fingerprinting-Library",
-            "stars": 189,
+            "stars": 190,
             "topics": []
           },
           "first_seen": "2026-08-28T18:50:58.398Z"
@@ -3215,7 +3264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:50:38.726Z",
+    "last_updated": "2026-11-28T15:42:06.066Z",
     "original_repository_info": {
       "archived": false,
       "description": "Materials about Encrypted Traffic Analysis",
@@ -3223,7 +3272,7 @@
       "id": 444001545,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-27T01:27:09Z",
+      "last_commit": "2026-11-28T09:14:37Z",
       "open_issues": 1,
       "owner": "linwhitehat",
       "repo": "ETA-Resource",
@@ -3238,7 +3287,7 @@
         "survey"
       ]
     },
-    "original_repository_sha": "fbde0619dc78497c5c06ba21db9b6a6c14b5c518",
+    "original_repository_sha": "5422d04d84421d67898e434e4b98c67654c55dab",
     "enhanced_repository": "enhansome/enhansome-ETA-Resource",
     "enhanced_repository_description": null,
     "title": "Awesome Content with stars"
