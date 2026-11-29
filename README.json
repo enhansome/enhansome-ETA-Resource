@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "CESNET",
             "repo": "cesnet-datazoo",
-            "stars": 56,
+            "stars": 57,
             "topics": [
               "computer-networks",
               "datasets",
@@ -1371,7 +1371,7 @@
                         "open_issues": 1,
                         "owner": "FIND-Lab",
                         "repo": "Website-Fingerprinting-Library",
-                        "stars": 190,
+                        "stars": 191,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T18:50:58.398Z"
@@ -2974,11 +2974,11 @@
             "id": 24911519,
             "language": "C++",
             "license": "Unlicense",
-            "last_commit": "2026-11-28T02:05:07Z",
-            "open_issues": 66,
+            "last_commit": "2026-11-29T10:01:02Z",
+            "open_issues": 64,
             "owner": "seladb",
             "repo": "PcapPlusPlus",
-            "stars": 3178,
+            "stars": 3179,
             "topics": [
               "cpp",
               "dpdk",
@@ -3152,7 +3152,7 @@
             "open_issues": 1,
             "owner": "FIND-Lab",
             "repo": "Website-Fingerprinting-Library",
-            "stars": 190,
+            "stars": 191,
             "topics": []
           },
           "first_seen": "2026-08-28T18:50:58.398Z"
@@ -3264,7 +3264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:42:06.066Z",
+    "last_updated": "2026-11-29T15:43:27.694Z",
     "original_repository_info": {
       "archived": false,
       "description": "Materials about Encrypted Traffic Analysis",
