@@ -123,7 +123,7 @@ This repository offers a curated collection of research and development resource
 
 | Dataset                                                                                                                                      | Description                              | Year | Status        |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ---- | ------------- |
-| [MobileTraffic](https://github.com/Abby-ZS/NUDT_MobileTraffic) ⭐ 61 \| 🐛 2 \| 📅 2024-01-15                                                 | 300+ Mobile Apps                         | 2024 | 🟡 No updates |
+| [MobileTraffic](https://github.com/Abby-ZS/NUDT_MobileTraffic) ⭐ 62 \| 🐛 2 \| 📅 2024-01-15                                                 | 300+ Mobile Apps                         | 2024 | 🟡 No updates |
 | [Network Multiflow Fingerprinting Datasets](https://github.com/shashadehuajiang/trace_classifier) ⭐ 55 \| 🐛 7 \| 🌐 Python \| 📅 2024-03-16 | UAV, IoT Device ID, ISD, KWS, SWF        | 2023 | 🟡 No updates |
 | [Itc-Net-Blend-60](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4661706)                                                              | Android Apps in Diverse Environments     | 2023 | 🟡 No updates |
 | [AnonProxy2023](https://github.com/MrRobotsAA/AnonProxy2023-Dataset) ⭐ 4 \| 🐛 0 \| 📅 2024-04-18                                            | Anonymous, Proxy, VPN                    | 2023 | 🟡 No updates |
@@ -239,7 +239,7 @@ Fingerprinting (SWF))(2023)
 
 * [ET-BERT: A Contextualized Datagram Representation with Pre-training Transformers for Encrypted Traffic Classification](https://dl.acm.org/doi/abs/10.1145/3485447.3512217). Xinjie Lin. `WWW 2022`. [\[code\]](https://github.com/linwhitehat/et-bert) ⭐ 687 | 🐛 0 | 🌐 Python | 📅 2026-07-23 [\[Reproduce\]](https://gitee.com/xxdxxdxxd/et-bert/blob/master/README.md)
 * [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://arxiv.org/abs/2405.11449). Tongze Wang. `ICNP 2024`. [\[code\]](https://github.com/wangtz19/NetMamba) ⭐ 190 | 🐛 0 | 🌐 Python | 📅 2026-04-05
-* [Yet Another Traffic Classifier: A Masked Autoencoder Based Traffic Transformer with Multi-Level Flow Representation](https://ojs.aaai.org/index.php/AAAI/article/view/25674). Ruijie Zhao. `AAAI 2023`. [\[code\]](https://github.com/NSSL-SJTU/YaTC) ⭐ 159 | 🐛 2 | 🌐 Python | 📅 2024-04-29
+* [Yet Another Traffic Classifier: A Masked Autoencoder Based Traffic Transformer with Multi-Level Flow Representation](https://ojs.aaai.org/index.php/AAAI/article/view/25674). Ruijie Zhao. `AAAI 2023`. [\[code\]](https://github.com/NSSL-SJTU/YaTC) ⭐ 160 | 🐛 2 | 🌐 Python | 📅 2024-04-29
 * [TrafficFormer: An Efficient Pre-trained Model for Traffic Data](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a102/22K50xTq93y). Guangmeng Zhou. `S&P 2025`. [\[code\]](https://github.com/IDP-code/TrafficFormer) ⭐ 119 | 🐛 9 | 🌐 Python | 📅 2025-01-18
 * [BTRFormer: Hierarchical Learning of Encrypted Traffic Using a Masked Autoencoder with Block-Based Traffic Representation](https://ieeexplore.ieee.org/abstract/document/11192383). Junnan Yin. `ICNP 2025`. [\[code\]](https://github.com/yyyjn/BTRFormer) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2025-10-21
 * [Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC](https://arxiv.org/abs/2508.02001). Chungang Lin. `NDSS 2027`. [\[code\]](https://github.com/lincgcg/Nepco) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-13
@@ -424,6 +424,7 @@ Fingerprinting (SWF))(2023)
   * [Enhancing Website Fingerprinting Attacks against Traffic Drift](https://www.ndss-symposium.org/wp-content/uploads/2026-s59-paper.pdf). Xinhao Deng. `NDSS 2026`. [\[code\]](https://github.com/Xinhao-Deng/Adaptive-WF-Attack) ⭐ 31 | 🐛 1 | 🌐 Python | 📅 2025-09-11
   * [Training Robust Classifiers for Classifying Encrypted Traffic under Dynamic Network Conditions](https://dl.acm.org/doi/10.1145/3719027.3765073). Yuqi Qing. `CCS 2025`. [\[code\]](https://github.com/XXnormal/MAML-Training-ETC) ⭐ 26 | 🐛 1 | 🌐 Python | 📅 2026-09-25
   * [Robust LLM-Based Website Fingerprinting under Dynamic Real-World Conditions](https://dl.acm.org/doi/pdf/10.1145/3774904.3792288). Xiyuan Zhao. `WWW 2026`.
+  * [Odysseus: A Context-Level Pre-training Framework for Out-of-Distribution Encrypted Traffic Classification](https://ieeexplore.ieee.org/document/11661019). Wenqi Dong. `IWQoS 2026`.
   * [Towards Context-Aware Traffic Classification via Time-Wavelet Fusion Network](https://dl.acm.org/doi/abs/10.1145/3690624.3709315). Ziming Zhao. `KDD 2025`.
   * [SnifferDog: Comprehensively Learning Heterogeneous Features of Network Traffic to Identify Malicious Flows](https://ieeexplore.ieee.org/abstract/document/11202220/keywords#keywords). Xi Luo. `TIFS 2025`.
   * [Respond to Change with Constancy: Instruction-tuning with LLM for Non-I.I.D. Network Traffic Classification](https://doi.org/10.1109/TIFS.2025.3574971). Xinjie Lin. `TIFS 2025`.
@@ -488,7 +489,7 @@ Fingerprinting (SWF))(2023)
 * [HorusEye: A Realtime IoT Malicious Traffic Detection Framework using Programmable Switches](https://www.usenix.org/conference/usenixsecurity23/presentation/dong-yutao). Yutao Dong. `USENIX Security 2023`. [\[code\]](https://github.com/vicTorKd/HorusEye) ⭐ 29 | 🐛 0 | 🌐 P4 | 📅 2023-08-06
 * [Leo: Online ML-based Traffic Classification at Multi-Terabit Line Rate](https://www.usenix.org/conference/nsdi24/presentation/jafri). Syed Usman Jafri. `NSDI 2024`. [\[code\]](https://github.com/Purdue-ISL/Leo) ⭐ 22 | 🐛 0 | 🌐 P4 | 📅 2026-06-13
 * [IIsy: Hybrid In-Network Classification Using Programmable Switches](https://ieeexplore.ieee.org/document/10439067). Changgang Zheng. `ToN 2024`. [\[code\]](https://github.com/In-Network-Machine-Learning/IIsy) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2024-06-13
-* [Synecdoche: Efficient and Accurate In-Network Traffic Classification via Direct Packet Sequential Pattern Matching](https://ieeexplore.ieee.org/document/11571501). Minyuan Xiao. `INFOCOM 2026`. [\[code\]](https://github.com/swampx/Synecdoche) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2026-01-15
+* [Synecdoche: Efficient and Accurate In-Network Traffic Classification via Direct Packet Sequential Pattern Matching](https://ieeexplore.ieee.org/document/11571501). Minyuan Xiao. `INFOCOM 2026`. [\[code\]](https://github.com/swampx/Synecdoche) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-01-15
 * [RIDS: Towards Advanced IDS via RNN Model and Programmable Switches Co-Designed Approaches](https://ieeexplore.ieee.org/document/10621290). Ziming Zhao. `INFOCOM 2024`. [\[code\]](https://github.com/Secbrain/RIDS/) ⭐ 11 | 🐛 0 | 🌐 C | 📅 2023-10-07
 * [NetVigil: Robust and Low-Cost Anomaly Detection for East-West Data Center Security](https://www.usenix.org/system/files/nsdi24-hsieh.pdf). Kevin Hsieh. `NSDI 2024`. [\[code\]](https://github.com/microsoft/Yatesbury) ⚠️ Archived
 * [LINC: Enabling Low-Resource In-network Classification and Incremental Model Update](https://smartinternet.group/wp-content/uploads/2024/09/paper-yhl-linc-icnp.pdf). Haolin Yan. `ICNP 2024`. [\[code\]](https://github.com/haolinyan/LINC) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2024-12-21
@@ -508,6 +509,7 @@ Fingerprinting (SWF))(2023)
   * [A Multifaceted Study on the Use of TLS and Auto-detect in Email Ecosystems](https://www.ndss-symposium.org/ndss2025/accepted-papers/). Ka Fun Tang. `NDSS 2025`. [\[code\]](https://github.com/tls-downgrade/email-security.git) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2024-12-06
   * [Enhanced Dynamics of IP Allocation: Fine-Grained IP Geolocation via Temporal-Spatial Correlation](https://ieeexplore.ieee.org/document/11217538). Yiyang Huang. `IEEE Transactions on Networking (ToN) 2025`. [\[code\]](https://github.com/iiehyy/TSG) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2024-10-31
   * [PrivAudit: A Dual-Lens Auditing Framework forWebsite Privacy Practices under the CCPA](https://dl.acm.org/doi/10.1145/3830454.3846679). Mohamed Moustafa Dawoud. `CCS 2026`. [\[code\]](https://github.com/r-andlab/PrivAudit) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-05
+  * [Bias in the Shadows: Explore Shortcuts in Encrypted Network Traffic Classification](https://ieeexplore.ieee.org/abstract/document/11661209). Chuyi Wang. `IWQoS 2026`.
   * [Mapping the unseen: Robust IP geolocation through the lens of uncertainty quantification](https://www.sciencedirect.com/science/article/abs/pii/S138912862500372X). Xueting Liu. `Computer Networks 2025`.
   * [Privacy protection of China’s top websites: A Multi-layer privacy measurement via network behaviours and privacy policies](https://www.sciencedirect.com/science/article/abs/pii/S0167404822000050). Xinjie Lin. `ComSec 2022`.
   * [Towards IP-based Geolocation via Fine-grained and Stable Webcam Landmarks](https://dl.acm.org/doi/10.1145/3366423.3380216). Zhihao Wang. `WWW 2020`.
@@ -518,7 +520,7 @@ Fingerprinting (SWF))(2023)
   * [6VecLM: Language Modeling in Vector Space for IPv6 Target Generation](https://link.springer.com/chapter/10.1007%2F978-3-030-67667-4_12). Tianyu Cui. `ECML/PKDD 2020`. [\[code\]](https://github.com/CuiTianyu961030/6VecLM) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2020-06-25
   * [IPv6 Prefix Target Generation through Pattern and Distribution Learning using Vision-Transformer and Guided-Diffusion](https://ieeexplore.ieee.org/document/11044676). Yaochen Ren. `INFOCOM 2025`.
 * Quality of Service
-  * [Horizon: A Hyper-Edge Observability Engine for Live Streaming Networks](https://dl.acm.org/doi/10.1145/3789240.3829153). Ziqian Liu. `SIGCOMM 2026`
+  * [Horizon: A Hyper-Edge Observability Engine for Live Streaming Networks](https://dl.acm.org/doi/10.1145/3789240.3829153). Ziqian Liu. `SIGCOMM 2026`.
   * [Network Traffic Statistical Upper Limit Prediction From Flow Features for Traffic Fluctuations](https://xplorestaging.ieee.org/document/11143543). Erina Takeshita. `ToN 2025`.
 
 <!--
@@ -749,8 +751,8 @@ https://dilidonglong.com/2019/04/26/tshark%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/
 
 # Tool Libraries and Frameworks
 
-* [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) ⭐ 3,179 | 🐛 64 | 🌐 C++ | 📅 2026-11-29
-* [PacketScope](https://github.com/Internet-Architecture-and-Security/PacketScope) ⭐ 1,456 | 🐛 11 | 🌐 C | 📅 2026-09-04
+* [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) ⭐ 3,179 | 🐛 65 | 🌐 C++ | 📅 2026-11-30
+* [PacketScope](https://github.com/Internet-Architecture-and-Security/PacketScope) ⭐ 1,456 | 🐛 12 | 🌐 C | 📅 2026-09-04
 * [Joy](https://github.com/cisco/joy) ⚠️ Archived
 * [CICFlowMeter](https://github.com/ahlashkari/CICFlowMeter) ⭐ 719 | 🐛 12 | 🌐 Java | 📅 2023-12-04
 * [mercury](https://github.com/cisco/mercury) ⭐ 524 | 🐛 16 | 🌐 C++ | 📅 2026-10-09
@@ -817,4 +819,4 @@ Thanks goes to these wonderful people!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
