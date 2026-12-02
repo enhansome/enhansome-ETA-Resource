@@ -105,7 +105,7 @@ This repository offers a curated collection of research and development resource
 | [CESNET-DataZoo](https://github.com/CESNET/cesnet-datazoo) ⭐ 57 \| 🐛 0 \| 🌐 Python \| 📅 2026-03-23                      | QUIC,TLS,TimeSeries,Concept Drift,ISP                                 | –    | 🟢 Regularly  |
 | [Behaviour-Centric Cybersecurity Center Datasets](https://www.yorku.ca/research/bccc/)                                     | DarkNet, IDS, Encrypted Traffic,VPN, Tor, I2P, Freenet, ZeroNet       | –    | 🟢 Regularly  |
 | [ANT](https://anonymous.4open.science/r/ant-main-suite-7BC0/README.md)                                                     | Network Traffic of Client-Side LLM Agent Execution, Behavior Auditing | 2026 | 🔵 New        |
-| [TrafficInstruct](https://github.com/zhengdao-li/TrafficInstruct) ⭐ 7 \| 🐛 0 \| 📅 2026-11-10                             | Multi-Task Traffic Instruction Tuning for LLMs                        | 2026 | 🔵 New        |
+| [TrafficInstruct](https://github.com/zhengdao-li/TrafficInstruct) ⭐ 9 \| 🐛 0 \| 📅 2026-11-10                             | Multi-Task Traffic Instruction Tuning for LLMs                        | 2026 | 🔵 New        |
 | [TQH-C2](https://zenodo.org/records/21523144)                                                                              | Encrypted C2 over TLS, QUIC and HTTP                                  | 2026 | 🔵 New        |
 | [WireGuard VPN-nonVPN](https://zenodo.org/records/18945858)                                                                | Paired Pre-Tunnel and Encrypted-Side WireGuard Flows                  | 2026 | 🔵 New        |
 | [CVE5G](https://ieee-dataport.org/documents/cve5g-5g-core-network-cyberattacks-dataset)                                    | 5G Core Network, DoS                                                  | 2026 | 🔵 New        |
@@ -113,7 +113,7 @@ This repository offers a curated collection of research and development resource
 | [ZLab-Traffic](https://github.com/zlabtraffic/ZLab-Traffic) ⭐ 40 \| 🐛 0 \| 📅 2026-11-08                                  | Plaintext-Ciphertext Mapping WFP Dataset                              | 2026 | 🔵 New        |
 | [VisQUIC](https://github.com/robshahla/VisQUIC) ⭐ 28 \| 🐛 4 \| 🌐 Python \| 📅 2026-04-06                                 | QUIC Traffic from Different Webpages                                  | 2025 | 🟡 No updates |
 | [CipherSpectrum](https://cspectrum.web.cse.unsw.edu.au)                                                                    | TLS 1.3 Web-Traffic for 40 Domains                                    | 2025 | 🟡 No updates |
-| [NETD](https://github.com/linwhitehat/NETD) ⭐ 19 \| 🐛 1 \| 🌐 Python \| 📅 2025-10-11                                     | Dynamic Non-I.I.D. Encrypted Traffic Dataset                          | 2025 | 🟡 No updates |
+| [NETD](https://github.com/linwhitehat/NETD) ⭐ 20 \| 🐛 1 \| 🌐 Python \| 📅 2025-10-11                                     | Dynamic Non-I.I.D. Encrypted Traffic Dataset                          | 2025 | 🟡 No updates |
 | [TrafficLLM Dataset](https://github.com/ZGC-LLM-Safety/TrafficLLM) ⭐ 453 \| 🐛 34 \| 🌐 Python \| 📅 2025-11-05            | Traffic Instruction Data for LLM Adaptation                           | 2025 | 🟡 No updates |
 | [Nym WF](https://zenodo.org/records/17840656)                                                                              | Mixnet, Tor, Website Fingerprinting                                   | 2025 | 🟡 No updates |
 | [Dalhousie IMA Traffic 2025](https://ieee-dataport.org/documents/dalhousie-nims-lab-ima-traffic-dataset-2025-0)            | Instant Messaging Apps, Group Chat                                    | 2025 | 🟡 No updates |
@@ -441,7 +441,7 @@ Fingerprinting (SWF))(2023)
   * [Listen to Minority: Encrypted Traffic Classification for Class Imbalance with Contrastive Pre-Training](https://ieeexplore.ieee.org/abstract/document/10287449). Xiang Li. `SECON 2023`.
   * [Few-shot encrypted traffic classification via multi-task representation enhanced meta-learning](https://www.sciencedirect.com/science/article/pii/S1389128623001767). Chen Yang. `Computer Networks 2023`.
 * Open-set
-  * [TrafficGPT: An LLM Approach for Open-Set Encrypted Traffic Classification](https://dl.acm.org/doi/abs/10.1145/3674213.3674217). Yasod Ginige. `AINTEC 2024`. [\[code\]](https://github.com/YasodGinige/TrafficGPT) ⭐ 62 | 🐛 2 | 🌐 Python | 📅 2025-11-05
+  * [TrafficGPT: An LLM Approach for Open-Set Encrypted Traffic Classification](https://dl.acm.org/doi/abs/10.1145/3674213.3674217). Yasod Ginige. `AINTEC 2024`. [\[code\]](https://github.com/YasodGinige/TrafficGPT) ⭐ 63 | 🐛 2 | 🌐 Python | 📅 2025-11-05
   * [Trafficllm: Llms for Improved Open-Set Encrypted Traffic Analysis](https://www.sciencedirect.com/science/article/pii/S1389128625008138). Yasod Ginige. `Computer Networks 2025`. [\[code\]](https://github.com/YasodGinige/TrafficLLM) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-05-14
   * [Reliable Open-Set Network Traﬃc Classification](https://ieeexplore.ieee.org/abstract/document/10900396). Xueman Wang. `TIFS 2025`.
   * [Knowing the unknowns: Network traffic detection with open-set semi-supervised learning](https://www.sciencedirect.com/science/article/abs/pii/S1389128624004626). Rui Chen. `Computer Networks 2024`.
@@ -751,7 +751,7 @@ https://dilidonglong.com/2019/04/26/tshark%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/
 
 # Tool Libraries and Frameworks
 
-* [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) ⭐ 3,179 | 🐛 65 | 🌐 C++ | 📅 2026-11-30
+* [PcapPlusPlus](https://github.com/seladb/PcapPlusPlus) ⭐ 3,179 | 🐛 70 | 🌐 C++ | 📅 2026-12-01
 * [PacketScope](https://github.com/Internet-Architecture-and-Security/PacketScope) ⭐ 1,456 | 🐛 12 | 🌐 C | 📅 2026-09-04
 * [Joy](https://github.com/cisco/joy) ⚠️ Archived
 * [CICFlowMeter](https://github.com/ahlashkari/CICFlowMeter) ⭐ 719 | 🐛 12 | 🌐 Java | 📅 2023-12-04
@@ -819,4 +819,4 @@ Thanks goes to these wonderful people!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

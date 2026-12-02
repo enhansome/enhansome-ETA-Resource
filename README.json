@@ -47,7 +47,7 @@
             "open_issues": 0,
             "owner": "zhengdao-li",
             "repo": "TrafficInstruct",
-            "stars": 7,
+            "stars": 9,
             "topics": []
           },
           "first_seen": "2026-11-28T15:42:06.066Z"
@@ -110,7 +110,7 @@
             "open_issues": 1,
             "owner": "linwhitehat",
             "repo": "NETD",
-            "stars": 19,
+            "stars": 20,
             "topics": [
               "dataset-generation",
               "encrypted-traffic-analysis",
@@ -2066,7 +2066,7 @@
                     "open_issues": 2,
                     "owner": "YasodGinige",
                     "repo": "TrafficGPT",
-                    "stars": 62,
+                    "stars": 63,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:50:58.398Z"
@@ -2974,8 +2974,8 @@
             "id": 24911519,
             "language": "C++",
             "license": "Unlicense",
-            "last_commit": "2026-11-30T02:58:27Z",
-            "open_issues": 65,
+            "last_commit": "2026-12-01T12:00:54Z",
+            "open_issues": 70,
             "owner": "seladb",
             "repo": "PcapPlusPlus",
             "stars": 3179,
@@ -3264,7 +3264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:31:33.249Z",
+    "last_updated": "2026-12-02T03:07:58.920Z",
     "original_repository_info": {
       "archived": false,
       "description": "Materials about Encrypted Traffic Analysis",
