@@ -68,7 +68,7 @@
             "open_issues": 0,
             "owner": "zlabtraffic",
             "repo": "ZLab-Traffic",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-09-16T11:49:58.010Z"
@@ -572,7 +572,7 @@
                     "open_issues": 0,
                     "owner": "lincgcg",
                     "repo": "Nepco",
-                    "stars": 5,
+                    "stars": 11,
                     "topics": []
                   },
                   "first_seen": "2026-10-10T12:44:40.069Z"
@@ -1947,7 +1947,7 @@
                     "open_issues": 1,
                     "owner": "Xinhao-Deng",
                     "repo": "Adaptive-WF-Attack",
-                    "stars": 31,
+                    "stars": 32,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:50:58.398Z"
@@ -2270,7 +2270,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2026-09-05T20:01:14Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "khashayarkhaj",
                     "repo": "Adaptive-Tamaraw",
                     "stars": 2,
@@ -2401,6 +2401,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification",
+                  "description": ". Chungang Lin. . [code]",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "IEEE TDSC 2026. Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification",
+                    "homepage": null,
+                    "id": 1212435320,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2026-09-02T08:26:06Z",
+                    "open_issues": 0,
+                    "owner": "lincgcg",
+                    "repo": "TraCare-ICT",
+                    "stars": 10,
+                    "topics": []
+                  },
+                  "first_seen": "2026-10-10T12:44:40.069Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Understanding Web Fingerprinting with a Protocol-Centric Approach",
                   "description": ". Bogdan Cebere. . [code]",
                   "children": [],
@@ -2425,27 +2446,6 @@
                     ]
                   },
                   "first_seen": "2026-08-28T18:50:58.398Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification",
-                  "description": ". Chungang Lin. . [code]",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "IEEE TDSC 2026. Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification",
-                    "homepage": null,
-                    "id": 1212435320,
-                    "language": "Python",
-                    "license": null,
-                    "last_commit": "2026-09-02T08:26:06Z",
-                    "open_issues": 0,
-                    "owner": "lincgcg",
-                    "repo": "TraCare-ICT",
-                    "stars": 5,
-                    "topics": []
-                  },
-                  "first_seen": "2026-10-10T12:44:40.069Z"
                 }
               ]
             }
@@ -2975,10 +2975,10 @@
             "language": "C++",
             "license": "Unlicense",
             "last_commit": "2026-12-01T12:00:54Z",
-            "open_issues": 70,
+            "open_issues": 75,
             "owner": "seladb",
             "repo": "PcapPlusPlus",
-            "stars": 3179,
+            "stars": 3180,
             "topics": [
               "cpp",
               "dpdk",
@@ -3264,7 +3264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:07:58.920Z",
+    "last_updated": "2026-12-03T07:53:11.936Z",
     "original_repository_info": {
       "archived": false,
       "description": "Materials about Encrypted Traffic Analysis",
